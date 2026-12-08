@@ -23,7 +23,7 @@ public class GameRunner {
             } else {
                 System.out.println("'" + answer + "' is the wrong answer ;(. The correct answer was '" + game.getCorrectAnswer() + "'.");
                 System.out.println("Let's try again, " + name + "!");
-                break;
+                return;
             }
 
             counter++;

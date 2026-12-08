@@ -2,11 +2,11 @@ package hexlet.code.games;
 
 public class EvenOrNot implements Game {
     private String correctAnswer;
-    private int currentQuestion;
+    private String currentQuestion;
 
     public void play() {
-        currentQuestion = (int) (Math.random() * 100);
-        var isEven = currentQuestion % 2 == 0;
+        currentQuestion = String.valueOf((int) (Math.random() * 100));
+        var isEven = Integer.parseInt(currentQuestion) % 2 == 0;
         correctAnswer = isEven ? "yes" : "no";
     }
 
@@ -18,7 +18,7 @@ public class EvenOrNot implements Game {
         return "Answer 'yes' if the number is even, otherwise answer 'no'.";
     }
 
-    public int getCurrentQuestion() {
+    public String getCurrentQuestion() {
         return currentQuestion;
     }
 }
