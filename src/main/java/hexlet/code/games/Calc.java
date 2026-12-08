@@ -4,25 +4,36 @@ public class Calc implements Game {
     private String correctAnswer;
     private String currentQuestion;
 
-    public void play() {
-        var x = (int) (Math.random() * 3);
+    private String getQuestion(int a, int b, String operand) {
+        return a + " " + operand + " " + b;
+    }
 
-        var number1 = (int) (Math.random() * 100);
-        var number2 = (int) (Math.random() * 100);
-        var number3 = (int) (Math.random() * 10);
-        var number4 = (int) (Math.random() * 10);
+    public void play() {
+        var COUNT_OF_CASES = 3;
+        var x = (int) (Math.random() * COUNT_OF_CASES);
+
+        var BIG_MAX_RANGE = 100;
+        var SMALL_MAX_RANGE = 10;
+        var number1 = (int) (Math.random() * BIG_MAX_RANGE);
+        var number2 = (int) (Math.random() * BIG_MAX_RANGE);
+        var number3 = (int) (Math.random() * SMALL_MAX_RANGE);
+        var number4 = (int) (Math.random() * SMALL_MAX_RANGE);
+
+        var PLUS_OPERAND = "+";
+        var MINUS_OPERAND = "-";
+        var MULTIPLY_OPERAND = "*";
 
         switch (x) {
             case 0:
-                currentQuestion = number1 + " + " + number2;
+                currentQuestion = getQuestion(number1, number2, PLUS_OPERAND);
                 correctAnswer = String.valueOf(number1 + number2);
                 break;
             case 1:
-                currentQuestion = number1 + " - " + number2;
+                currentQuestion = getQuestion(number1, number2, MINUS_OPERAND);
                 correctAnswer = String.valueOf(number1 - number2);
                 break;
             case 2:
-                currentQuestion = number3 + " * " + number4;
+                currentQuestion = getQuestion(number3, number4, MULTIPLY_OPERAND);
                 correctAnswer = String.valueOf(number3 * number4);
                 break;
             default:

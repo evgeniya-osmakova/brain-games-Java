@@ -25,7 +25,8 @@ public class PrimeOrNot implements Game {
     }
 
     public void play() {
-        var x = (int) (Math.random() * 100);
+        var MAX_RANGE = 100;
+        var x = (int) (Math.random() * MAX_RANGE);
         currentQuestion = String.valueOf(x);
         correctAnswer = isPrime(x) ? "yes" : "no";
     }

@@ -5,8 +5,10 @@ public class GCD implements Game {
     private String currentQuestion;
 
     public void play() {
-        var number1 = (int) (Math.random() * 100);
-        var number2 = (int) (Math.random() * 100);
+        var MAX_RANGE = 100;
+
+        var number1 = (int) (Math.random() * MAX_RANGE);
+        var number2 = (int) (Math.random() * MAX_RANGE);
 
         currentQuestion = number1 + " " + number2;
 
