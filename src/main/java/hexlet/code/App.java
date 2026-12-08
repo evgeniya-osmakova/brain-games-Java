@@ -1,19 +1,10 @@
 package hexlet.code;
 
+import hexlet.code.games.EvenOrNot;
+
 import java.util.Scanner;
 
 public class App {
-    private static void runGame(Game game) {
-        var name = Cli.greeting();
-        game.play();
-        if (game.getSuccess()) {
-            System.out.println("Congratulations, " + name + "!");
-        } else {
-            System.out.println("'" + game.getWrongAnswer() + "' is the wrong answer ;(. The correct answer was '" + game.getCorrectAnswer() + "'.");
-            System.out.println("Let's try again, " + name + "!");
-        }
-    }
-
     static void main() {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the game number and press Enter.");
@@ -30,7 +21,7 @@ public class App {
                 Cli.greeting();
                 break;
             case "2":
-                runGame(new EvenOrNot());
+                GameRunner.runGame(new EvenOrNot());
                 break;
             default:
                 break;
