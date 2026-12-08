@@ -15,10 +15,8 @@ public class App {
         System.out.println("5 - Progression");
         System.out.println("6 - Prime");
         System.out.println("0 - Exit");
-
+        System.out.println("Your choice: ");
         String answer = scanner.nextLine().toLowerCase().trim();
-
-        System.out.println("Your choice: " + answer);
 
         switch (answer) {
             case "1":
