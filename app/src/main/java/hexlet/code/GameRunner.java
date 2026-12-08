@@ -16,7 +16,7 @@ public class GameRunner {
         while (counter < 3) {
             game.play();
             System.out.println("Question: " + game.getCurrentQuestion());
-            String answer = scanner.next().toLowerCase().trim();
+            String answer = scanner.nextLine().toLowerCase().trim();
 
             if (answer.equals(game.getCorrectAnswer())) {
                 System.out.println("Correct!");

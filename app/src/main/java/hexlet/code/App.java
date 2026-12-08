@@ -16,7 +16,7 @@ public class App {
         System.out.println("6 - Prime");
         System.out.println("0 - Exit");
 
-        String answer = scanner.next().toLowerCase().trim();
+        String answer = scanner.nextLine().toLowerCase().trim();
 
         System.out.println("Your choice: " + answer);
 
@@ -42,5 +42,7 @@ public class App {
             default:
                 break;
         }
+
+        scanner.close();
     }
 }
