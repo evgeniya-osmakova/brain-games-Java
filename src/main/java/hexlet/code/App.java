@@ -1,9 +1,6 @@
 package hexlet.code;
 
-import hexlet.code.games.Calc;
-import hexlet.code.games.EvenOrNot;
-import hexlet.code.games.GCD;
-import hexlet.code.games.Progression;
+import hexlet.code.games.*;
 
 import java.util.Scanner;
 
@@ -16,6 +13,7 @@ public class App {
         System.out.println("3 - Calc");
         System.out.println("4 - GCD");
         System.out.println("5 - Progression");
+        System.out.println("6 - Prime");
         System.out.println("0 - Exit");
 
         String answer = scanner.next().toLowerCase().trim();
@@ -37,6 +35,9 @@ public class App {
                 break;
             case "5":
                 GameRunner.runGame(new Progression());
+                break;
+            case "6":
+                GameRunner.runGame(new PrimeOrNot());
                 break;
             default:
                 break;
