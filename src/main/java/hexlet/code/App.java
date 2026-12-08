@@ -5,7 +5,7 @@ import hexlet.code.games.*;
 import java.util.Scanner;
 
 public class App {
-    public static void main(String[] args) {
+    static void main() {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the game number and press Enter.");
         System.out.println("1 - Greet");
